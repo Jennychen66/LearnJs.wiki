@@ -3,3 +3,4 @@
   *  [online ECMA-Script](http://www.ecma-international.org/ecma-262/6.0/index.html)
   * [A javascript lib tutorials](https://flaviocopes.com/tags/node/)
   * [Javascript ES6](https://medium.freecodecamp.org/write-less-do-more-with-javascript-es6-5fd4a8e50ee2)
+  * [Someone's ES6 Online Learning Record](https://github.com/songjinzhong/ES6Learning)
