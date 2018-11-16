@@ -11,5 +11,6 @@
 8. [angular-6-error-nullinjectorerror-no-provider-for-router](https://stackoverflow.com/questions/51419602/angular-6-error-nullinjectorerror-no-provider-for-router)
 9. [Tutorial: Project Clarity and Angular CLI](https://medium.com/@beeman/tutorial-project-clarity-and-angular-cli-50d845a24d5b)
 10. [Getting started with Angular CLI and Project Clarity](https://g00glen00b.be/angular-project-clarity/)
-
+11. [angular Doc](https://angular.io/guide/dependency-injection-navtree)
+12. [RxJS](https://rxjs-dev.firebaseapp.com/api/operators/map)
 
