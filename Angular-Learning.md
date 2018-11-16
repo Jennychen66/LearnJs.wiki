@@ -8,6 +8,7 @@
 5. [How Angular uses NgZone/Zone.js for Dirty Checking](https://blog.bitsrc.io/how-angular-uses-ngzone-zone-js-for-dirty-checking-faa12f98cd49)
 5. [How to debug angular application](https://angularfirebase.com/lessons/methods-for-debugging-an-angular-application/)
 7. [Angular ERROR:TEMPLATE PARSE ERRORS: ADD “CUSTOM_ELEMENTS_SCHEMA” TO THE ‘@NGMODULE.SCHEMAS’](https://hassantariqblog.wordpress.com/2016/10/12/angular2-template-parse-errors-add-custom_elements_schema-to-the-ngmodule-schemas/)
+8. [angular-6-error-nullinjectorerror-no-provider-for-router](https://stackoverflow.com/questions/51419602/angular-6-error-nullinjectorerror-no-provider-for-router)
 
 
 
