@@ -9,6 +9,6 @@
 5. [How to debug angular application](https://angularfirebase.com/lessons/methods-for-debugging-an-angular-application/)
 7. [Angular ERROR:TEMPLATE PARSE ERRORS: ADD “CUSTOM_ELEMENTS_SCHEMA” TO THE ‘@NGMODULE.SCHEMAS’](https://hassantariqblog.wordpress.com/2016/10/12/angular2-template-parse-errors-add-custom_elements_schema-to-the-ngmodule-schemas/)
 8. [angular-6-error-nullinjectorerror-no-provider-for-router](https://stackoverflow.com/questions/51419602/angular-6-error-nullinjectorerror-no-provider-for-router)
-
+9. [Tutorial: Project Clarity and Angular CLI](https://medium.com/@beeman/tutorial-project-clarity-and-angular-cli-50d845a24d5b)
 
 
