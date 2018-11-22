@@ -13,4 +13,5 @@
 10. [Getting started with Angular CLI and Project Clarity](https://g00glen00b.be/angular-project-clarity/)
 11. [angular Doc](https://angular.io/guide/dependency-injection-navtree)
 12. [RxJS](https://rxjs-dev.firebaseapp.com/api/operators/map)
+13. [Angular CLI proxy configuration](https://itnext.io/angular-cli-proxy-configuration-4311acec9d6f)
 
