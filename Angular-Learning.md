@@ -16,4 +16,5 @@
 13. [Angular CLI proxy configuration](https://itnext.io/angular-cli-proxy-configuration-4311acec9d6f)
 14. [HTTP Example with Observables](https://codecraft.tv/courses/angular/http/http-with-observables/)
 15. [difference between localStorage and sessionStorage](https://www.quora.com/What-is-the-difference-between-sessionstorage-localstorage-and-Cookies)
-
+16. [Solutions about 'Expression has changed after it was checked'](https://blog.angular-university.io/angular-debugging/)
+17. [Solutions about 'Expression has changed after it was checked'](https://blog.angularindepth.com/everything-you-need-to-know-about-the-expressionchangedafterithasbeencheckederror-error-e3fd9ce7dbb4)
