@@ -4,3 +4,7 @@
   * [A javascript lib tutorials](https://flaviocopes.com/tags/node/)
   * [Javascript ES6](https://medium.freecodecamp.org/write-less-do-more-with-javascript-es6-5fd4a8e50ee2)
   * [Someone's ES6 Online Learning Record](https://github.com/songjinzhong/ES6Learning)
+  * [ES6 in depth](https://hacks.mozilla.org/2015/07/es6-in-depth-classes/)
+  * [ES6 New Features](http://es6-features.org/#StaticMembers)
+  * [exploring ES6](http://exploringjs.com/es6/ch_classes.html)
+  * [ES6 good hands](http://es6.ruanyifeng.com/)
