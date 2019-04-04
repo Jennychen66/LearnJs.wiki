@@ -18,3 +18,4 @@
 15. [difference between localStorage and sessionStorage](https://www.quora.com/What-is-the-difference-between-sessionstorage-localstorage-and-Cookies)
 16. [Solutions about 'Expression has changed after it was checked'](https://blog.angular-university.io/angular-debugging/)
 17. [Solutions about 'Expression has changed after it was checked'](https://blog.angularindepth.com/everything-you-need-to-know-about-the-expressionchangedafterithasbeencheckederror-error-e3fd9ce7dbb4)
+18. [Angular Routing — Best Practices for Enterprise Applications](https://itnext.io/angular-routing-best-practices-for-enterprise-applications-da539e4a6d42)
