@@ -19,3 +19,4 @@
 16. [Solutions about 'Expression has changed after it was checked'](https://blog.angular-university.io/angular-debugging/)
 17. [Solutions about 'Expression has changed after it was checked'](https://blog.angularindepth.com/everything-you-need-to-know-about-the-expressionchangedafterithasbeencheckederror-error-e3fd9ce7dbb4)
 18. [Angular Routing — Best Practices for Enterprise Applications](https://itnext.io/angular-routing-best-practices-for-enterprise-applications-da539e4a6d42)
+19. [angular routing lazy-loading](https://stackblitz.com/angular/naodjlaejxk?file=src%2Fapp%2Fcustomers%2Fcustomers.module.ts)
